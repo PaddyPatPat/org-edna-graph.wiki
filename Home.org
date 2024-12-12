@@ -1,7 +1,7 @@
 Welcome to the org-edna-graph wiki!
 
 ** Project setup.
-- [[constraints.org][Constraints]]
+- [[Constraints]]
   Things that define the constraints of the project.
 - [[requirements.org][Requirements]]
   Requirements that the project must meet.
