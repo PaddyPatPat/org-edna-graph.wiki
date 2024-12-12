@@ -1,7 +1,7 @@
 Welcome to the org-edna-graph wiki!
 
 ** Project setup.
-[[Constraints.org][Constraints]]
+[[constraints.org][Constraints]]
 [[requirements.org][Requirements]]
 
 ** [[org_edna_setup_guidelines.org][org-edna setup guidelines.]]
