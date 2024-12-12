@@ -1,0 +1,5 @@
+* Potentially useful tools.
+
+** [[https://github.com/lytex/org-graph-edna/tree/master][org-graph-enda]]
+A package for creating dependency graphs in Org mode using PlantUML.
+*** [[org_graph_enda_discussion.org][org-graph-enda discussion.]]

@@ -3,6 +3,10 @@ Welcome to the org-edna-graph wiki!
 ** Project setup.
 [[constraints.org][Constraints]]
 [[requirements.org][Requirements]]
+[[existing_discussion.org][Existing discussions.]]
+
+** [[potentially_useful_tools.org][Potentially useful tools.]]
 
 ** [[org_edna_setup_guidelines.org][org-edna setup guidelines.]]
+
 
