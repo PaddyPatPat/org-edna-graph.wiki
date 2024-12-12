@@ -1,4 +1,2 @@
-* Constraints.
-
-** [[project_management_guidelines.org][Project management guidelines]]
+* [[project_management_guidelines.org][Project management guidelines]]
 The README.org file for an introduction and overviews, while the Wiki serves as a platform for hosting project context, discussions about work, and recording decisions.
