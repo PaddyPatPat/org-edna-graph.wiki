@@ -1,12 +1,16 @@
 Welcome to the org-edna-graph wiki!
 
 ** Project setup.
-[[constraints.org][Constraints]]
-[[requirements.org][Requirements]]
-[[existing_discussion.org][Existing discussions.]]
+- [[constraints.org][Constraints]]
+  Things that define the constraints of the project.
+- [[requirements.org][Requirements]]
+  Requirements that the project must meet.
+- [[existing_discussion.org][Existing discussions.]]
+  Useful existing discussions elsewhere on the net. 
 
 ** [[potentially_useful_tools.org][Potentially useful tools.]]
+Existing tools and methods that might prove useful.
 
 ** [[org_edna_setup_guidelines.org][org-edna setup guidelines.]]
-
+Personally I found org-edna very difficult to install successfully so here is some guidelines to help others with the installation.
 
