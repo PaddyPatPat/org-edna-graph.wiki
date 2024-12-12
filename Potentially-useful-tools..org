@@ -1,9 +1,9 @@
 * [[https://github.com/lytex/org-graph-edna/tree/master][lytex/org-graph-enda]]
 An Emacs package for creating a PlantUML file from existing org-edna dependencies.
-*** Things that are missing.
-**** There is no interactive defun within this package.
+** Things that are missing.
+*** There is no interactive defun within this package.
 It requires another function to call it.
-**** TODO Can it gather from multiple files?
+*** TODO Can it gather from multiple files?
 Or is it restricted to only looking at one file at a time?
 
 ** The code performs the following tasks.
