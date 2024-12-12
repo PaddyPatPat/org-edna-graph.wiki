@@ -1,3 +1,4 @@
 Welcome to the org-edna-graph wiki!
 
-[[Constraints]]
+[[Constraints.org][Constraints]]
+[[requirements.org][Requirements]]

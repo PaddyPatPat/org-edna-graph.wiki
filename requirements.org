@@ -1,0 +1,8 @@
+* Requirements.
+
+** An org-mode dependency package.
+*** Options:
+**** org-depend
+Org-depend only allows to set TODO keywords and has no functionality to control scheduled dates or other advanced stuff.
+**** org-edna
+Org-edna is a more capable version of org-depend for defining dependencies. 
