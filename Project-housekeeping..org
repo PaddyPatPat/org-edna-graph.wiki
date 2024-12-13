@@ -15,3 +15,10 @@ At the moment they are in the project repo which doesn't make any sense.
 * Figure out how to have track tasks in this wiki.
 Keep in mind that it would be good to follow literate programming techniques.
 Perhaps this will require me to use something other than Github or Github org-mode?
+
+* Embraces literate programming.
+Considering how new I am to programming, literate programming seems to only be a helpful thing for a new person learning how to program. Also, it would make sense to me that this would also make it easier for other people to collaborate as the description of the code is right there. 
+
+
+* Can be installed using the package Straight.el.
+Straight.el is a very helpful way of installing packages directly from their git repositories. 
