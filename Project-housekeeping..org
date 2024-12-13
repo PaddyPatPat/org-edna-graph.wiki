@@ -11,3 +11,6 @@ Work out why this is.
 
 * Figure out how to host the wiki images in the wiki repo.
 At the moment they are in the project repo which doesn't make any sense.
+
+* Figure out how to have track tasks in this wiki.
+Keep in mind that it would be good to follow literate programming techniques.
