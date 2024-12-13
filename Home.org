@@ -1,12 +1,9 @@
 Welcome to the org-edna-graph wiki!
 
-** Project setup.
-- [[constraints.org][Constraints]]
-  Things that define the constraints of the project.
-- [[requirements.org][Requirements]]
-  Requirements that the project must meet.
-- [[existing_discussion.org][Existing discussions.]]
-  Useful existing discussions elsewhere on the net. 
+** Project guidelines.
+- [[constraints.org][Constraints] Things that define the constraints of the project.
+- [[requirements.org][Requirements]]: Requirements that the project must meet.
+- [[existing_discussion.org][Existing discussions]]: Useful existing discussions elsewhere on the net. 
 
 ** [[potentially_useful_tools.org][Potentially useful tools.]]
 Existing tools and methods that might prove useful.
