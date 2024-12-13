@@ -14,3 +14,4 @@ At the moment they are in the project repo which doesn't make any sense.
 
 * Figure out how to have track tasks in this wiki.
 Keep in mind that it would be good to follow literate programming techniques.
+Perhaps this will require me to use something other than Github or Github org-mode?
