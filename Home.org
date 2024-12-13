@@ -14,3 +14,4 @@ Existing tools and methods that might prove useful.
 ** [[org-edna setup guidelines.]]
 Personally I found org-edna very difficult to install successfully so here is some guidelines to help others with the installation.
 
+** [[Project housekeeping.]]
