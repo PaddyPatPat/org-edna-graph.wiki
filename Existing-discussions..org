@@ -1,5 +1,7 @@
 * [[https://karl-voit.at/2020/08/14/project-mgt-draft/][Karl Voit's "A Draft Workflow for Advanced Project Management Using Org Mode and Org Edna"]]
 
+[[https://github.com/PaddyPatPat/org-edna-graph/blob/main/images/2020-08-14%20Garage%20Project%20-%20dangling%20nodes%20--%20publicvoit.png]]
+
 ** Things that are missing.
 
 *** There doesn't appear to be any automation for creating the PlantUML file.
