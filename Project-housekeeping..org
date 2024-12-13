@@ -8,3 +8,6 @@ This is to host the context of the project and the discussion regarding what sho
 ** Links to pages that work on Github link to pages that don't exist as far as Emacs is concerned.
 Work out why this is.
 ** Lines that begin with words like =TODO= do not show the =TODO= on the webpage.
+
+* Figure out how to host the wiki images in the wiki repo.
+At the moment they are in the project repo which doesn't make any sense.
