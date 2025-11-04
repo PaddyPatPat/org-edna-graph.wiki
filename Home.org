@@ -1,18 +1,1 @@
-Welcome to the org-edna-graph wiki!
-
-** Project setup.
-- [[Constraints]]
-  Things that define the constraints of the project.
-- [[Requirements]]
-  Requirements that the project must meet.
-- [[Existing discussions.]]
-  Useful existing discussions elsewhere on the net.
-
-** [[Potentially useful tools.]]
-Existing tools and methods that might prove useful.
-
-** [[org-edna setup guidelines.]]
-Personally I found org-edna very difficult to install successfully so here is some guidelines to help others with the installation.
-
-** [[Project housekeeping.]]
-Guidelines for the project, focusing on the role of README.org for introductions and the Wiki for project context and discussions. Also listing some of the issues with the current wiki setup.
+All of the wiki has been moved into the main repository so that Claude can access it easier.
